@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A premium, glassmorphic Todo application using Vanilla JS.">
+    <title>Sleek Todo | Elevate Your Productivity</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+    
+    <main class="app-container">
+        <header>
+            <h1>My Tasks</h1>
+            <p class="subtitle">Organize your day, beautifully.</p>
+        </header>
+
+        <section class="input-section">
+            <form id="todo-form">
+                <input type="text" id="todo-input" placeholder="What needs to be done?" autocomplete="off" />
+                <button type="submit" id="add-btn" aria-label="Add Todo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <div class="list-header">
+                <span class="task-count"><strong id="pending-count">0</strong> tasks remaining</span>
+                <button id="clear-completed" class="subtle-btn" style="display: none;">Clear Completed</button>
+            </div>
+            <ul id="todo-list" class="todo-list">
+                <!-- Todo items will be inserted here dynamically -->
+            </ul>
+            <div id="empty-state" class="empty-state">
+                <div class="empty-icon">✓</div>
+                <p>All caught up!</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
